@@ -1,15 +1,14 @@
-
 document.addEventListener('DOMContentLoaded', () => {
 
-  // ==================== SUBTÍTULO ANIMADO ====================
+
 
   const subtitleEl = document.getElementById('subtitle');
 
   const phrases = [
-    'Técnico en Programación',
-    'Apasionado por la Tecnología',
-    'Programador Junior',
-    'Actualmente Cursando CIBERSEGURIDAD (Respaldo SPARKFOUND)'
+    'Estudiante de Ciberseguridad | SOC & Blue Team',
+    'Técnico en Computación | Soporte IT',
+    'Desarrollo Web & Seguridad de Sistemas',
+    'Formación en Ciberseguridad (CFP 41 / Sparkfound)'
   ];
 
   let index = 0;
@@ -32,11 +31,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
-  // ==================== NAVEGACIÓN ====================
-
   const links = Array.from(document.querySelectorAll('.menu a'));
 
-  const sections = ['top', 'about', 'portfolio', 'contact']
+  const sections = ['top', 'about', 'skills', 'portfolio', 'contact']
     .map(id => document.getElementById(id))
     .filter(Boolean);
 
@@ -102,37 +99,19 @@ document.addEventListener('DOMContentLoaded', () => {
   if (aboutSection && aboutToggle && aboutText && aboutCv) {
 
     aboutToggle.addEventListener('click', () => {
-
-      // Alternar entre los dos paneles
       const showingCv = aboutSection.classList.toggle('show-cv');
 
-      // Actualizar accesibilidad y estado de la flecha
-      aboutToggle.setAttribute(
-        'aria-expanded',
-        String(showingCv)
-      );
-
+      aboutToggle.setAttribute('aria-expanded', String(showingCv));
       aboutToggle.setAttribute(
         'aria-label',
         showingCv ? 'Volver a Sobre mí' : 'Ver currículum'
       );
 
-      aboutText.setAttribute(
-        'aria-hidden',
-        String(showingCv)
-      );
+      aboutText.setAttribute('aria-hidden', String(showingCv));
+      aboutCv.setAttribute('aria-hidden', String(!showingCv));
 
-      aboutCv.setAttribute(
-        'aria-hidden',
-        String(!showingCv)
-      );
-
-      // Evitar que el enlace oculto reciba el foco del teclado
       if (cvCard) {
-        cvCard.setAttribute(
-          'tabindex',
-          showingCv ? '0' : '-1'
-        );
+        cvCard.setAttribute('tabindex', showingCv ? '0' : '-1');
       }
     });
 

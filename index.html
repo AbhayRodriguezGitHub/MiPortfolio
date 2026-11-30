@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -25,19 +24,38 @@
       <img src="./res/BARRA.png" alt="Barra de navegación">
 
       <nav class="menu" aria-label="Navegación principal">
-        <a href="#top" class="active">Portafolio</a>
+        <a href="#top" class="active">Inicio</a>
         <a href="#about">Sobre mí</a>
+        <a href="#skills">Habilidades</a>
         <a href="#portfolio">Proyectos</a>
         <a href="#contact">Contacto</a>
       </nav>
     </div>
 
     <figure class="avatar">
-      <img src="./res/ABHAY.png" alt="Abhay Rodriguez">
-    </figure>
+  <div class="hex-border">
+    <div class="hex-inner">
+      <img src="./res/4x4.png" alt="Abhay Rodriguez">
+    </div>
+  </div>
+</figure>
 
     <h1 class="hero__name">ABHAY RODRIGUEZ</h1>
     <h2 class="hero__subtitle" id="subtitle"></h2>
+
+    <div class="hero__actions">
+      <a
+        href="./res/CV_Abhay_Rodriguez.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-primary"
+      >
+        Descargar CV
+      </a>
+      <a href="#skills" class="btn-secondary">
+        Ver Habilidades
+      </a>
+    </div>
 
   </header>
 
@@ -47,7 +65,6 @@
     alt=""
   >
 
-  <!-- ==================== SOBRE MÍ ==================== -->
   <section id="about" class="section">
 
     <div class="about-header">
@@ -63,46 +80,46 @@
       </button>
     </div>
 
-    <!-- Ambos paneles deben permanecer dentro de este contenedor -->
+   
     <div class="about-stage">
 
-      <!-- Panel 1: presentación -->
+    
       <div class="about-panel about-text" aria-hidden="false">
 
         <p class="section__text">
-          Soy técnico en Informática, egresado de la Escuela Técnica
-          N.º 35 «Ingeniero Eduardo Latzina», donde desarrollé mi interés
-          por la programación y la tecnología.
+          Soy <strong>Técnico en Computación</strong>, egresado de la Escuela Técnica
+          N.º 35 «Ingeniero Eduardo Latzina», con formación en mantenimiento e
+          instalación de sistemas informáticos (con foco en hardware) y conocimientos
+          de programación y desarrollo web.
         </p>
 
         <p class="section__text">
-          Cuento con formación en mantenimiento e instalación de sistemas
-          informáticos y experiencia en proyectos de desarrollo, como la
-          creación de videojuegos en Java y mi participación en el
-          desarrollo de una página web institucional.
+          Cuento con experiencia práctica en proyectos tecnológicos, incluyendo el
+          desarrollo de videojuegos en Java, la participación en una página web
+          institucional y la creación de mi propio portafolio web.
         </p>
 
         <p class="section__text">
-          Actualmente, continúo ampliando mis conocimientos en ciberseguridad
-          y marketing digital, con el objetivo de seguir creciendo
-          profesionalmente y afrontar nuevos desafíos en el ámbito tecnológico.
+          Actualmente me estoy formando en <strong>Ciberseguridad</strong> (CFP 41 / Sparkfound),
+          abarcando principios de Red, Blue y Purple Team, con gran foco en
+          <strong>SOC y manejo de incidentes</strong>.
         </p>
 
         <p class="section__text">
-          Me caracterizo por ser una persona organizada, responsable y
-          comprometida con el aprendizaje continuo. Me interesa resolver
-          problemas, explorar nuevas tecnologías y aplicar mis conocimientos
-          en proyectos que me permitan seguir desarrollándome profesionalmente.
+          Me caracterizo por ser una persona organizada, responsable y comprometida
+          con el aprendizaje continuo. Busco una oportunidad para aplicar mis
+          conocimientos, adquirir experiencia profesional y seguir creciendo en el
+          área de IT y Ciberdefensa (Blue Team).
         </p>
 
       </div>
 
-      <!-- Panel 2: miniatura del currículum -->
+      
       <div class="about-panel about-cv" aria-hidden="true">
 
         <a
           class="cv-card"
-          href="./res/CURRICULUM.pdf"
+          href="./res/CV_Abhay_Rodriguez.pdf"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Abrir currículum completo en PDF"
@@ -122,6 +139,52 @@
   <img
     class="separator"
     src="./res/SEPARADOR4.png"
+    alt=""
+  >
+
+  <!-- ==================== HABILIDADES ==================== -->
+  <section id="skills" class="section">
+
+    <h2 class="section__title">Habilidades Técnicas</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <h3>Ciberseguridad (En curso)</h3>
+        <ul class="skill-tags">
+          <li>Incidentes en SOC</li>
+          <li>Ciberdefensa (Blue Team)</li>
+          <li>Principios Red / Blue / Purple Team</li>
+          <li>Fundamentos de Ciberseguridad</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <h3>Sistemas y Soporte IT</h3>
+        <ul class="skill-tags">
+          <li>Mantenimiento de Sistemas</li>
+          <li>Instalación de SO</li>
+          <li>Hardware y Diagnóstico</li>
+          <li>Resolución de Problemas</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <h3>Desarrollo y Herramientas</h3>
+        <ul class="skill-tags">
+          <li>Java</li>
+          <li>HTML5 / CSS3</li>
+          <li>JavaScript</li>
+          <li>Git & GitHub</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <img
+    class="separator"
+    src="./res/SEPARADOR2.png"
     alt=""
   >
 
